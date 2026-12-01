@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="sworldcraftjobs"
+version="0.1.2"
+displayName="SworldCraft - Métiers"
+authors="FourthRuneStudio"
+description="Six métiers et des quêtes journalières récompensées par RunePurse."
+
+[[dependencies.sworldcraftjobs]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.102,26.4)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sworldcraftjobs]]
+modId="minecraft"
+type="required"
+versionRange="[26.3]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sworldcraftjobs]]
+modId="runepurse"
+type="required"
+versionRange="[0.1.1,0.2)"
+ordering="AFTER"
+side="BOTH"
