@@ -10,11 +10,17 @@ Minecraft Java **26.3** · NeoForge **26.3.0.102** · **Java 25** · **RunePurse
 
 ## Métiers et quêtes
 
+![RuneGuild — Main professions menu](./2.png)
+
 Les six métiers progressent en parallèle. Le serveur compte l’extraction avec un outil adapté, la coupe de troncs, la récolte à maturité, le retrait de potions effectivement brassées, la reproduction et l’élimination de monstres. L’XP et les objectifs sont réservés au mode Survie ou Aventure.
 
 Les paliers des niveaux 5 à 45 débloquent des actions. Le quartz du Nether est disponible au niveau 15 et les débris antiques au niveau 45. Le niveau 50 est le palier de maîtrise. Chaque palier de cinq niveaux crédite automatiquement RunePurse et augmente de cinq points le bonus d’XP du métier. Les valeurs d’XP par action affichées sur les fiches sont les valeurs de base.
 
+![RuneGuild — Miner XP and ore unlocks](./3.png)
+
 Les dix quêtes de la journée proposent des objectifs déjà accessibles au joueur. Les récompenses des quêtes se réclament dans le journal. Ce journal se renouvelle à minuit, heure de Paris. Les niveaux, la progression des quêtes et les récompenses déjà encaissées sont enregistrés dans le monde.
+
+![RuneGuild — Daily quests and RunePurse rewards](./1.png)
 
 ## Compiler les sources
 
